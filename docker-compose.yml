@@ -2,17 +2,13 @@ version: '3.8'
 
 services:
   backend:
-    build:
-      context: .
-      dockerfile: Dockerfile.api
+    build: ./api
     container_name: backend
     expose:
       - "5000"
 
   frontend:
-    build:
-      context: .
-      dockerfile: Dockerfile.frontend
+    build: ./frontend
     container_name: frontend
 
   proxy:
